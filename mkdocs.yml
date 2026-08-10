@@ -43,6 +43,7 @@ nav:
         - 'Install Java': 'os/ubuntu/installation/install-java.md'
         - 'Install Kodi': 'os/ubuntu/installation/install-kodi.md'
         - 'Install MkDocs': 'os/ubuntu/installation/install-mkdocs.md'
+        - 'Install MKVToolNix': 'os/ubuntu/installation/install-mkvtoolnix.md'
         - 'Install Mosquitto': 'os/ubuntu/installation/install-mosquitto.md'
         - 'Install MySQL Workbench': 'os/ubuntu/installation/install-mysql-workbench.md'
         - 'Install MySQL': 'os/ubuntu/installation/install-mysql.md'
