@@ -32,6 +32,7 @@ nav:
         - 'Install Arduino IDE': 'os/ubuntu/installation/install-arduino-ide.md'
         - 'Install Discord': 'os/ubuntu/installation/install-discord.md'
         - 'Install Docker CE': 'os/ubuntu/installation/install-docker.md'
+        - 'Install FileZilla': 'os/ubuntu/installation/install-filezilla.md'
         - 'Install FreeCAD': 'os/ubuntu/installation/install-freecad.md'
         - 'Install GIT': 'os/ubuntu/installation/install-git.md'
         - 'Install GIMP': 'os/ubuntu/installation/install-gimp.md'
