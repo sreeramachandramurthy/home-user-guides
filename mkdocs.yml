@@ -23,6 +23,8 @@ nav:
     - 'Ubuntu':
       - 'Softwares': 'os/ubuntu/softwares.md'
       - 'How To':
+        - 'Check for Drive Errors': 'os/ubuntu/how-to/smartmontools/check-for-drive-errors.md'
+        - 'Manage Cron Jobs': 'os/ubuntu/how-to/manage-cron-jobs/manage-cron-jobs.md'
         - 'Mount Drive on Boot': 'os/ubuntu/how-to/mount-drive-on-boot/mount-drive-on-boot.md'
         - 'Remove Snap': 'os/ubuntu/how-to/remove-snap/remove-snap.md'
         - 'Increase LVM Partition Size': 'os/ubuntu/how-to/increase-lvm-partition-size/increase-lvm-partition-size.md'
